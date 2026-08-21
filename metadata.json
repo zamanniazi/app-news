@@ -1,0 +1,6 @@
+{
+  "name": "Post Ustasi - 9:16 News Post Generator",
+  "description": "9:16 vertical news post and story generator with AI Uzbek Cyrillic copy, channel branding, image styling, and high-res export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
